@@ -16,7 +16,9 @@
       "32": "logo/32.png",
       "16": "logo/16.png" 
     },
+    "side_panel": { "default_path": "panel/dist/index.html" },
     "permissions": [
+        "sidePanel",
         "tabs",
         "history",
         "storage"
@@ -34,4 +36,3 @@
       }
     ]
   }
-  
